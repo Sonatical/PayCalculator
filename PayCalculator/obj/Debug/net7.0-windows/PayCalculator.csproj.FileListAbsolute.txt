@@ -1,0 +1,16 @@
+C:\Users\CHilsgen1s\source\repos\PayCalculator\bin\Debug\net7.0-windows\PayCalculator.exe
+C:\Users\CHilsgen1s\source\repos\PayCalculator\bin\Debug\net7.0-windows\PayCalculator.deps.json
+C:\Users\CHilsgen1s\source\repos\PayCalculator\bin\Debug\net7.0-windows\PayCalculator.runtimeconfig.json
+C:\Users\CHilsgen1s\source\repos\PayCalculator\bin\Debug\net7.0-windows\PayCalculator.dll
+C:\Users\CHilsgen1s\source\repos\PayCalculator\bin\Debug\net7.0-windows\PayCalculator.pdb
+C:\Users\CHilsgen1s\source\repos\PayCalculator\obj\Debug\net7.0-windows\PayCalculator.PayCalculator.resources
+C:\Users\CHilsgen1s\source\repos\PayCalculator\obj\Debug\net7.0-windows\PayCalculator.csproj.GenerateResource.cache
+C:\Users\CHilsgen1s\source\repos\PayCalculator\obj\Debug\net7.0-windows\PayCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CHilsgen1s\source\repos\PayCalculator\obj\Debug\net7.0-windows\PayCalculator.AssemblyInfoInputs.cache
+C:\Users\CHilsgen1s\source\repos\PayCalculator\obj\Debug\net7.0-windows\PayCalculator.AssemblyInfo.cs
+C:\Users\CHilsgen1s\source\repos\PayCalculator\obj\Debug\net7.0-windows\PayCalculator.csproj.CoreCompileInputs.cache
+C:\Users\CHilsgen1s\source\repos\PayCalculator\obj\Debug\net7.0-windows\PayCalculator.dll
+C:\Users\CHilsgen1s\source\repos\PayCalculator\obj\Debug\net7.0-windows\refint\PayCalculator.dll
+C:\Users\CHilsgen1s\source\repos\PayCalculator\obj\Debug\net7.0-windows\PayCalculator.pdb
+C:\Users\CHilsgen1s\source\repos\PayCalculator\obj\Debug\net7.0-windows\PayCalculator.genruntimeconfig.cache
+C:\Users\CHilsgen1s\source\repos\PayCalculator\obj\Debug\net7.0-windows\ref\PayCalculator.dll

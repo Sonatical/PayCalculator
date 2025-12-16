@@ -1,0 +1,5 @@
+C:\Users\CHilsgen1s\source\repos\PayCalculator\bin\Release\net7.0-windows\publish\PayCalculator.exe
+C:\Users\CHilsgen1s\source\repos\PayCalculator\bin\Release\net7.0-windows\publish\PayCalculator.dll
+C:\Users\CHilsgen1s\source\repos\PayCalculator\bin\Release\net7.0-windows\publish\PayCalculator.deps.json
+C:\Users\CHilsgen1s\source\repos\PayCalculator\bin\Release\net7.0-windows\publish\PayCalculator.runtimeconfig.json
+C:\Users\CHilsgen1s\source\repos\PayCalculator\bin\Release\net7.0-windows\publish\PayCalculator.pdb
